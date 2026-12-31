@@ -3,8 +3,8 @@ import { describe, it, expect } from 'vitest';
 import App from '../src/App';
 
 describe('App', () => {
-  it('renders the application heading', () => {
+  it('renders the landing page', () => {
     render(<App />);
-    expect(screen.getByRole('heading', { name: /AI Resume Analyzer/i })).toBeInTheDocument();
+    expect(screen.getByText(/ResumeAI/i)).toBeInTheDocument();
   });
 });
